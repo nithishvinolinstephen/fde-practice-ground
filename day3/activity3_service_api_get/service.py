@@ -33,4 +33,4 @@ def create_invoice(invoice_data):
         # Write back to the file
         f.seek(0)
         json.dump(data, f, indent=4)
-        f.truncate()
+        f.truncate() 
